@@ -4,7 +4,7 @@ object Dependencies {
 
   private val circeVersion      = "0.14.17"
   private val fs2Version        = "3.16.0"
-  private val sttpClientVersion = "3.11.0"
+  private val sttpClientVersion = "3.11.1"
 
   val core: Seq[ModuleID] = Seq(
     "ch.qos.logback"                   % "logback-classic"                % "1.6.8",
